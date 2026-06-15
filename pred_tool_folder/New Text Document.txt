@@ -1,0 +1,7 @@
+tm_stp = 5 (3 : 6, interval of 1)
+lr_pow = -4.5 (-5.0 : -3.0, interval of 0.25)
+lstm_hidden_units = 50 (200 : 400, interval of 50)
+batch_size_pow = 2 (2 : 5, interval of 1)
+lstm_layers = 1 (1:2, interval of 1)
+only_lstm_units = 150 (50 : 300, interval of 50)
+branch_layer_neurons = 100 (50 : 300, interval of 50)
